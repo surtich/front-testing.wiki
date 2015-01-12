@@ -21,13 +21,13 @@ Although we have found a couple of drawbacks:
 
 ## Other tested tools:
 
-[Stubby](https://github.com/mrak/stubby4node): We have discarded this tool because it is not a fake server, but rather a naive server. Stubby does not intercept requests, instead what it does is start a real server. This can cause problems of automation like need for permissions, DNS resolution, etc.
+- [Stubby](https://github.com/mrak/stubby4node): We have discarded this tool because it is not a fake server, but rather a naive server. Stubby does not intercept requests, instead what it does is start a real server. This can cause problems of automation like need for permissions, DNS resolution, etc.
 
-[Mock Server](http://www.mock-server.com/): It is a tool very similar to Nock. We preferred Nock because it has seemed more intuitive and easy to use.
+- [Mock Server](http://www.mock-server.com/): It is a tool very similar to Nock. We preferred Nock because it has seemed more intuitive and easy to use.
 
-[CasperJS](http://casperjs.org/): Although it has a more powerful interface than Zombie, it has not been possible for us to integrate with Cucumber.js. The reason is that Casper is running as an independent program and not like a Node library. As it turns out Cucumber.js is a separate program too, there is no way to integrate both easily.
+- [CasperJS](http://casperjs.org/): Although it has a more powerful interface than Zombie, it has not been possible for us to integrate with Cucumber.js. The reason is that Casper is running as an independent program and not like a Node library. As it turns out Cucumber.js is a separate program too, there is no way to integrate both easily.
 
-[SppokyJS](https://github.com/WaterfallEngineering/SpookyJS): It is a tool to embed CasperJS into Node. We have discarted it becaause there is a problem when running the [Cucumber example](https://github.com/WaterfallEngineering/SpookyJS/tree/master/examples/cucumber). In any case, Spooky requires a lot of extra configuration to integrate with Cucumber and we believe that is not the right solution. Furthermore Cucumber scenarios need to be defined in a special way (see the last step):
+- [SppokyJS](https://github.com/WaterfallEngineering/SpookyJS): It is a tool to embed CasperJS into Node. We have discarted it becaause there is a problem when running the [Cucumber example](https://github.com/WaterfallEngineering/SpookyJS/tree/master/examples/cucumber). In any case, Spooky requires a lot of extra configuration to integrate with Cucumber and we believe that is not the right solution. Furthermore Cucumber scenarios need to be defined in a special way (see the last step):
 
 ```cucumber
 Scenario: Forward
@@ -40,3 +40,4 @@ Scenario: Forward
   And run
 ```
 
+- [Webdriver](http://docs.seleniumhq.org/projects/webdriver/) using [WebDriverIO](http://webdriver.io/) and [WD](https://github.com/admc/wd) clients. We have had problems with XHR requests. We think it is because WebDriver runs the client application in a different process than Node is running, therefore, Nock is unable to intercept XHR requests. One possible solution would be to use Stubby rather than Nock but we have already explained why we do not like Stubby.
