@@ -18,3 +18,10 @@ Although we have found a couple of drawbacks:
 
 - We have not been able to use the latest version of Zombie (currently 2.5.1) for a problem to test an XHR request to return a response with an error statusCode (4xx or 5xx). See [issue](https://github.com/assaf/zombie/issues/835).
 - Zombie is very fast to not use a real browser but has the disadvantage that it could happen that the behavior of the application with Zombie differs from a real browser. However this has not happened in simple tests performed.
+
+## Other tested tools:
+
+[Stubby](https://github.com/mrak/stubby4node): We have discarded this tool because it is not a fake server, but rather a naive server. Stubby does not intercept requests, instead what it does is start a real server. This can cause problems of automation like need for permissions, DNS resolution, etc.
+
+[Mock Server](http://www.mock-server.com/): It is a tool very similar to Nock. We preferred Nock because it has seemed more intuitive and easy to use.
+
