@@ -3,6 +3,7 @@
 - We want to automate the Cucumber tests defined over the fron-end of a Web application.
 - The client application communicates with a Restful server using XHR requests.
 - During the tests execution we have no access to the real server and we have to implement a fake Restful server.
+- We want to use Node.
 
 ## The tools we have finally chosen are:
 
@@ -41,3 +42,14 @@ Scenario: Forward
 ```
 
 - [Webdriver](http://docs.seleniumhq.org/projects/webdriver/) using [WebDriverIO](http://webdriver.io/) and [WD](https://github.com/admc/wd) clients. We have had problems with XHR requests. We think it is because WebDriver runs the client application in a different process than Node is running, therefore, Nock is unable to intercept XHR requests. One possible solution would be to use Stubby rather than Nock but we have already explained why we do not like Stubby.
+
+## Tools we would like to try:
+
+- [Sinon.js](http://sinonjs.org/): It has a fake server and we want to compare with Nock.
+
+- [Karma](http://karma-runner.github.io/0.12/index.html): It would allow to run the tests in real browsers.
+
+-[karma-cucumberjs]: To integrate Karma with Cucumber.
+
+- [Capybara](https://github.com/jnicklas/capybara) with JavaScript driver.
+
