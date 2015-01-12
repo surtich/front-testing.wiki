@@ -25,3 +25,4 @@ Although we have found a couple of drawbacks:
 
 [Mock Server](http://www.mock-server.com/): It is a tool very similar to Nock. We preferred Nock because it has seemed more intuitive and easy to use.
 
+[CasperJS](http://casperjs.org/): Although it has a more powerful interface than Zombie, it has not been possible for us to integrate with Cucumber.js. The reason is that Casper is running as an independent program and not like a Node library. As it turns out Cucumber.js is a separate program too, there is no way to integrate both easily.
