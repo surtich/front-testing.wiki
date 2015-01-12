@@ -26,3 +26,17 @@ Although we have found a couple of drawbacks:
 [Mock Server](http://www.mock-server.com/): It is a tool very similar to Nock. We preferred Nock because it has seemed more intuitive and easy to use.
 
 [CasperJS](http://casperjs.org/): Although it has a more powerful interface than Zombie, it has not been possible for us to integrate with Cucumber.js. The reason is that Casper is running as an independent program and not like a Node library. As it turns out Cucumber.js is a separate program too, there is no way to integrate both easily.
+
+[SppokyJS](https://github.com/WaterfallEngineering/SpookyJS): It is a tool to embed CasperJS into Node. We have discarted it becaause there is a problem when running the [Cucumber example](https://github.com/WaterfallEngineering/SpookyJS/tree/master/examples/cucumber). In any case, Spooky requires a lot of extra configuration to integrate with Cucumber and we believe that is not the right solution. Furthermore Cucumber scenarios need to be defined in a special way (see the last step):
+
+```cucumber
+Scenario: Forward
+  Given I go to "/1.html"
+  And I go to "/2.html"
+  And I go to "/3.html"
+  And I go back
+  When I go forward
+  Then I should be on "3\.html"
+  And run
+```
+
