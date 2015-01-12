@@ -49,7 +49,7 @@ Scenario: Forward
 
 - [Karma](http://karma-runner.github.io/0.12/index.html): It would allow to run the tests in real browsers.
 
--[karma-cucumberjs]: To integrate Karma with Cucumber.
+- [karma-cucumberjs](https://github.com/s9tpepper/karma-cucumberjs): To integrate Karma with Cucumber.
 
 - [Capybara](https://github.com/jnicklas/capybara) with JavaScript driver.
 
