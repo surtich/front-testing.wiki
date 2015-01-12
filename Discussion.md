@@ -18,7 +18,7 @@ We have been able to automate the defined tests.
 Although we have found a couple of drawbacks:
 
 - We have not been able to use the latest version of Zombie (currently 2.5.1) because a problem to test an XHR request to return a response with an error statusCode (4xx or 5xx). See [issue](https://github.com/assaf/zombie/issues/835).
-- Zombie is very fast to not use a real browser but has the disadvantage that it could happen that the behavior of the application with Zombie differs from a real browser. However this has not happened in simple tests performed.
+- Zombie is very fast because It is not using a real browser but has the disadvantage that it could happen that the behavior of the application with Zombie differs from a real browser. However this has not happened in simple tests performed.
 
 ## Other tested tools:
 
