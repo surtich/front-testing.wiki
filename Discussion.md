@@ -57,6 +57,8 @@ Scenario: Forward
 
 - [Capybara](https://github.com/jnicklas/capybara) with JavaScript driver.
 
+- [Buster.JS](http://docs.busterjs.org/en/latest/)
+
 - [Hock](https://github.com/mmalecki/hock): Nock based library but starting a real server.
 
 - [Shmock](https://github.com/xetorthio/shmock): Built on the top of Express, it is a real HTTP server.
