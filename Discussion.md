@@ -57,3 +57,10 @@ Scenario: Forward
 
 - [Capybara](https://github.com/jnicklas/capybara) with JavaScript driver.
 
+- [Hock](https://github.com/mmalecki/hock): Nock based library but starting a real server.
+
+- [Shmock](https://github.com/xetorthio/shmock): Built on the top of Express, it is a real HTTP server.
+
+- [Pretender](https://github.com/trek/pretender) Seems similar to Nock.
+
+- [Pact](https://github.com/realestate-com-au/pact): Mock server written in Ruby
