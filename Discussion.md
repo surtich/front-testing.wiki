@@ -22,7 +22,11 @@ Although we have found a couple of drawbacks:
 
 ## Other tested tools:
 
-- [Stubby](https://github.com/mrak/stubby4node): We have discarded this tool because it is not a fake server, but rather a naive server. Stubby does not intercept requests, instead what it does is start a real server. This can cause problems of automation like need for permissions, DNS resolution, etc.
+- [Stubby](https://github.com/mrak/stubby4node): We have discarded this tool because it is not a fake server, but rather a DSL server. Stubby does not intercept requests, instead what it does is start a real server. This can cause problems of automation like need for permissions, DNS resolution, etc.
+
+Stubby can be useful when the tests can not be run in the same process than the mock Web server, since then it will be necessary to start a real server.
+
+An interesting feature of Stubby is that you can add or modify endpoints by doing HTTP calls. So, you can, for example, change the server response between the first and second invocation of an endpoint. With Nock we can do something similar with the `times` function ([see example](https://github.com/IGZJavierPerez/front-testing/blob/nock%2Bzombie%2Bcucumber/nock/server.js))
 
 - [Mock Server](http://www.mock-server.com/): It is a tool very similar to Nock. We preferred Nock because it has seemed more intuitive and easy to use.
 
